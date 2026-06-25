@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi 👋, I'm Shivam Tawar
 
-<!--
-**Shivam-Tawar/Shivam-Tawar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Aspiring Java Backend Developer
 
-Here are some ideas to get you started:
+I'm passionate about backend development using Java and Spring Boot. Currently learning backend technologies and improving my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🌱 Currently learning Spring Boot & Hibernate
+- 💻 Interested in Java Backend Development
+- 🎯 Looking for Internship & Entry-Level Opportunities
+- 📍 Indore, Madhya Pradesh
+
+## 🛠️ Tech Stack
+
+- Java
+- Spring Boot
+- Hibernate
+- MySQL
+- SQL
+- Git
+- GitHub
+- HTML
+- CSS
+
+## 📫 Connect with Me
+
+- LinkedIn: www.linkedin.com/in/shivam-tawar-b64042290
